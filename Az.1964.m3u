@@ -1,0 +1,213 @@
+#EXTM3U
+#EXTINF:0,AZ TV
+http://fcpkjln3.lunexas.top/iptv/WEALRY5P4CFLY4/32205/index.m3u8
+#EXTINF:0,İctimai TV
+http://flussonic.izone.az:80/ictimaitv/mono.m3u8
+#EXTINF:0,Space TV
+http://flussonic.izone.az:80/spacetv/mono.m3u8
+#EXTINF:0,Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:0,Xəzər TV
+http://185.32.44.154/xezertv/index.m3u8
+#EXTINF:0,ATV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:0,ATV Sinema TV 
+http://fcpkjln3.lunexas.top/iptv/WEALRY5P4CFLY4/16068/index.m3u8
+#EXTINF:0,ATV Vivace TV 
+http://7d4a4c32.ottrast.com/iptv/7E826L8UZGSGPK/16068/index.m3u8
+#EXTINF:0,Real TV
+http://flussonic.izone.az:80/realtv/index.m3u8
+#EXTINF:0,Arb TV
+http://flussonic.izone.az:80/arb/mono.m3u8
+#EXTINF:0,Arb Kəpəz TV
+http://85.132.78.122:8050/dashjs/stream/index.mpd
+#EXTINF:0,Arb 24 TV
+http://flussonic.izone.az:80/arb24/index.m3u8
+#EXTINF:0,Arb Günəş TV
+http://flussonic.izone.az/arbgunesh/index.m3u8
+#EXTINF:0,Kanal S TV
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:0,İdman TV
+http://erlyvideo.izone.az:80/idmanaz/mono.m3u8
+#EXTINF:0,CBC TV
+http://flussonic.izone.az:80/cbc/index.m3u8
+#EXTINF:0,CBC SPORT TV
+http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
+#EXTINF:0,SPORT TV
+http://ru3.hls.gd/ch1693/mono.m3u8?token=gasanov.v2_uIHEm0nElsa2yk0IiL1mF8WG0XzVUr0XPq9MOaMXH0B-pPfcjMeAf_UjYTo-fGw6fywkc9iQEr_6
+#EXTINF:0,SPORT TV 2
+http://s10.00x00.es/11942/index.m3u8?token=90D8285FEB0E
+#EXTINF:0,TVNET SPORT
+http://s10.00x00.es/11943/index.m3u8?token=90D8285FEB0E
+#EXTINF:0,Mədəniyyət TV
+http://flussonic.izone.az:80/medeniyyet/mono.m3u8
+#EXTINF:0, Naxçıvan TV
+http://ru3.hls.gd/ch1692/mono.m3u8?token=gasanov.v2_oNzno75QFNchUaFfmVatwQOnmYb0Xv6UQ95LVHTb5bnMHZ6VuD81IMW67oKZH81GYojErdKH92uv
+#EXTINF:0,Səhiyyə TV
+http://185.32.44.154/sehiyye/index.m3u8
+#EXTINF:0,Dünya TV
+http://flussonic.izone.az/dunyatv/index.m3u8
+#EXTINF:0,Biznes TV
+http://ott.pro4k.ovh:80/live/elwenzulfeliyevcorat/8986177265/361.ts
+#EXTINF:0,Qafkaz TV
+https://str.yodacdn.net/qafkaz/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoicWFmcWF6dHYiLCJpcCI6IjM3LjExNC4xNTQuMjQ1IiwidWFoIjoiZDU3NzI2ZWMxNWZkYmExOSIsImlhdCI6MTc5NTg3MjQ1MiwiZXhwIjoxNzk1ODc0MjUyLCJqdGkiOiI0MjA0ODM4ZGU5ZjZhY2M2In0.YxZ2x0jGqgAlx3wE8d0mOZdq5v-jT6KhgLegbxHmsjo
+#EXTINF:0,Qafqaz TV
+https://str.yodacdn.net/qafkaz/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoicWFmcWF6dHYiLCJpcCI6IjM3LjExNC4xNTQuMjQ1IiwidWFoIjoiZDU3NzI2ZWMxNWZkYmExOSIsImlhdCI6MTc5NjQ3MTc1MSwiZXhwIjoxNzk2NDczNTUxLCJqdGkiOiJhYzViODc0NTkxNGYzNGY2In0.s1UzZRw1wNpFTqn67Mu3lXLshW99KXdL7KU-Kxl3Cs4
+#EXTINF:0,Qavqaz TV
+https://streams.livetv.az/external/qafqaztv/playlist.m3u8
+#EXTINF:0,Rihat TV
+https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
+#EXTINF:0,Retro Mega TV
+http://51.210.110.78/11452/index.m3u8?token=7B2B2613134F
+#EXTINF:0,Retro Music TV
+http://nyg4lclh.streamoras.top/iptv/SVK2PE6MURA73QNGWYWQN7N3/31558/index.m3u8
+#EXTINF:0,Cırtdan TV
+http://ott.pro4k.ovh:80/live/elwenzulfeliyevcorat/8986177265/29.ts
+#EXTINF:0,DİGİNET sinema
+https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
+#EXTINF:0,H TV sinema
+http://45.143.11.26/hls/htv-sinema-5/playlist.m3u8
+#EXTINF:0,Günaz TV
+https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:0,Kinozal TV
+http://ott.pro4k.ovh:80/live/elwenzulfeliyevcorat/8986177265/363.ts
+#EXTINF:0,TV 1
+http://ott.pro4k.ovh:80/live/elwenzulfeliyevcorat/8986177265/1944.ts
+#EXTINF:0,Apa TV
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:0,B TV 1
+https://btvxeber.com/hls/live/main_stream.m3u8
+#EXTINF:0,B TV 2
+https://btvxeber.com/hls/live/main_stream.m3u8?cookieCheck=1
+#EXTINF:0,Səs TV
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+#EXTINF:0,Sirius TV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
+#EXTINF:0,Şirvan TV 
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:0,İsmayılı TV
+https://217.117.29.109/ismayillitv/hls/yayin/index.m3u8
+#EXTINF:0,Gəncə TV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1ganjatv.m3u8
+#EXTINF:0,Fix TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:0,El TV
+http://85.132.53.162:1935/live/eltv/chunklist_.m3u8
+#EXTINF:0,F TV
+http://stream.ftv.az/live/ftv.m3u8
+#EXTINF:0,Könül TV 1
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
+#EXTINF:0,Könül TV 2
+http://ru3.hls.gd/ch1704/mono.m3u8?token=gasanov.v2_9ON2_Tv-C9pB2ScGqkYqu689lsMl1fSR0DqTItAb6rfbMMl29nBUxOdw8bfDmxYlIYH2F86Jn9v0
+#EXTINF:0,Könül Music TV
+https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
+#EXTINF:0,KN Music TV
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:0,Muz TV
+http://erlyvideo.izone.az:80/muztvaz/mono.m3u8
+#EXTINF:0,Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:0,TMB TV
+http://ott.pro4k.ovh:80/live/elwenzulfeliyevcorat/8986177265/35.ts
+#EXTINF:0,TMB əmlak
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/SYS2RNDV8SRQSTWNKXSCKTG3/16046/index.m3u8
+#EXTINF:0,TMB TV 1
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/tmb-tv.m3u8
+#EXTINF:0,TMB TV 2
+https://iptv-org.github.io/iptv/countries/az.m3u](https://iptv-org.github.io/iptv/countries/az.m3u
+#EXTINF:0,Mahnı TV
+https://mahnitvonline.xyz/mahnitv/index.m3u8
+#EXTINF:0,Sima TV
+https://a8.radyotelekom.com.tr:3377/stream/play.m3u8
+#EXTINF:0,Vibe TV
+http://165.140.240.173/vibetvaz/stream.m3u8
+#EXTINF:0,Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:0,Neo play TV
+https://a8.radyotelekom.com.tr:3800/stream/play.m3u8
+#EXTINF:0,Simvol TV
+https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
+#EXTINF:0,TV 36
+https://zemmedya.online/tv36/hls/yayin/index.m3u8
+#EXTINF:0,Alvin TV
+https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/chunklist_w1662536712.m3u8
+#EXTINF:0,Alvin ovçu TV
+http://catcast.ismailturret.workers.dev/alvinovcu.m3u8
+#EXTINF:0,Alvin music TV
+http://catcast.ismailturret.workers.dev/alvinmusic.m3u8
+#EXTINF:0,Vostok TV
+https://bl.rutube.ru/livestream/da7bcfc0c302a2f0a46f030c9ef8a02b/index.m3u8?s=_Syxj3KikSJ3DOenrWp5AQ&e=2069068474&scheme=https
+#EXTINF:0,Live TV
+http://tv.mobyservice.ru/livetv/index.m3u8
+#EXTINF:0,Vip TV
+http://nyg4lclh.streamoras.top/iptv/SVK2PE6MURA73QNGWYWQN7N3/16052/index.m3u8
+#EXTINF:0,Ulduz TV 1
+https://catcast.ismailturret.workers.dev/ulduz-tv.m3u8
+#EXTINF:0,Ulduz TV 2
+https://catcast-bana-sor.biz-az.workers.dev/index.m3u8?id=ulduz-tv.m3u8
+#EXTINF:0,Max TV
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:0,Azstar TV
+http://live.livestreamtv.ca/azstar/azstar/playlist.m3u8
+#EXTINF:0,Rihat music TV
+https://catcast.ismailturret.workers.dev/rihattv.m3u8
+#EXTINF:0,Bayzan hits TV
+https://catcast-bana-sor.biz-az.workers.dev/index.m3u8?id=bayzan-hits
+#EXTINF:0,Bayzan slow TV
+https://catcast.ismailturret.workers.dev/bayzan-slow.m3u8
+#EXTINF:0,Bayzan music TV
+https://catcast.ismailturret.workers.dev/bayzan-music.m3u8
+#EXTINF:0,Music Azərbaycan TV
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:0,Music Azərbaycan POP TV
+https://4turkpop.cdn-yayin.tr/4turkpop/index.m3u8
+#EXTINF:0,KATV1
+http://nyg4lclh.streamoras.top/iptv/SVK2PE6MURA73QNGWYWQN7N3/16042/index.m3u8
+#EXTINF:0,MCJ shoppıng
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6A6GZ4R66BG7T67Q3MN3VLMT/16046/index.m3u8
+#EXTINF:0,Qur'an TV
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:0,Əşraq TV
+https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8
+#EXTINF:0,Hadi TV
+https://bucharest.zeuscdn724.com/lb0/H3/index.m3u8
+#EXTINF:0,Musavat TV
+https://stream.musavat.tv/tv.m3u8
+#EXTINF:0,Vilayət TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+#EXTINF:0,Səhər TV
+https://lb-cdn.sepehrtv.ir/securelive3/saharazarsd/576p.m3u8
+#EXTINF:0,Sahand TV
+https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
+#EXTINF:0,Sabalan TV
+https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8
+#EXTINF:0,Son Ümid TV
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/playlist.m3u8
+#EXTINF:0, Qərbi Azerbaycan TV
+https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
+#EXTINF:0,Zəhra TV
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
+#EXTINF:0,Kanal 12 TV
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+#EXTINF:0,Kanal 35 TV
+http://str.yodacdn.net/kanal35/tracks-v1a1/mono.m3u8
+#EXTINF:0,SİRİUS HD TV
+https://streamsat.siriushdtv-onlineclap.workers.dev/siriustvhd.m3u8
+#EXTINF:0,Yeni film TV
+http://80.69.59.104:8090/index.m3u8
+#EXTINF:0,Винни-Пух
+https://river-3-344.rtbcdn.ru/hls-vod/o_BY5674hSq6Xi6DgQ0rNA/1796483596/2520/0x5000039ce8694e35/d06005362097434ca7882c1192205f2d.mp4.m3u8?i=848x472_610
+#EXTINF:0,T
+https://river-4-421.rtbcdn.ru/hls-vod/6QGy9DrB_qlpp4sh7vMT8A/1796484250/3542/0x5000c500fad943ab/150aa930f9a24e1ea26d4d0826da3c8d.mp4.m3u8?i=1448x1080_4339
+#EXTINF:0,D
+https://river-1.rutube.ru/hls-vod/VwwK-4jvZwCeMFB5OFW8vA/1796482684/1905/0x5000c500e53964cb/b74200cb45aa4aeeb41b7fdac5b69ee4.mp4.m3u8?i=320x272_373
+#EXTINF:0,N
+https://river-4-442.rtbcdn.ru/hls-vod/lBxEivSo3tI-EJN6mesbqg/1796483266/2658/0x5000039ce868e839/6747d2f8298346ab841572079a696e99.mp4.m3u8?i=640x480_553
+#EXTINF:0,S
+https://river-4-436.rtbcdn.ru/hls-vod/8NORVsCBUfWRSNcWTiAd8A/1796483990/3586/0x5000c500fae0700b/4db24957de4042c5b3c4a7929b0d41e3.mp4.m3u8?i=952x720_1428
+#EXTINF:0,Tülkü
+https://portal.azertag.az/uploads/video/5b1e6984e7d54.mp4
+#EXTINF:0,Uşaq və külək
+https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRUMxH5yzSqorYoms5BcY7GPt2QHMw0ca48nw
+#EXTINF:0,Maşa və ayı
+https://portal.azertag.az/uploads/video/636e099da2c2b.mp4
